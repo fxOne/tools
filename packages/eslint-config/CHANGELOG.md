@@ -5,6 +5,22 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## To Be Released
 
+## 6.0.0
+
+- **BREAKING CHANGE**: Update `@stylistic/eslint-plugin` to `^6.1.0`. Its
+  formatting rules report code the 5.x rules accepted — `list-style` folds a
+  dangling `,\n)` after a multi-line argument, `indent` now checks the
+  indentation of object property values, `dot-location` defaults to `property`,
+  `no-multi-spaces` no longer exempts aligned properties. Run `eslint --fix`
+  after upgrading. Requires Node.js `^20.19.0 || ^22.13.0 || >=24`
+- `@fxone/eslint-config/tailwind` also rejects `uppercase`: the shared look has
+  no uppercase eyebrow labels
+- Update `eslint-plugin-better-tailwindcss` to `^4.12.0`,
+  `eslint-plugin-sort-keys-shorthand` to `^5.1.2` and `typescript-eslint` to
+  `^8.76.0`
+- TypeScript 7 is not supported yet: `typescript-eslint` accepts
+  `typescript <6.1.0`, so the peer range stays `^5.0.0 || ^6.0.0`
+
 ## 5.1.0
 
 - Add `@fxone/eslint-config/tailwind`: the Tailwind rules for apps on

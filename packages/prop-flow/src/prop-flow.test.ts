@@ -121,8 +121,7 @@ describe('analyseProps', () => {
         cwd: FIXTURE_DIR,
         file: 'button.tsx',
         tsconfig: '../nested/tsconfig.json',
-      }),
-    ).toThrow(/does not include button\.tsx/);
+      })).toThrow(/does not include button\.tsx/);
   });
 
   it('rejects a tsconfig path that does not exist', () => {

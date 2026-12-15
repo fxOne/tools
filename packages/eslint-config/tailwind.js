@@ -47,6 +47,10 @@ const restrict = [
     pattern: `${VARIANT}tracking-(?:wide|wider|widest)$`,
   },
   {
+    message: '"$0" sets text in capitals; the shared look has no uppercase eyebrow labels. Write the text in sentence case.',
+    pattern: `${VARIANT}uppercase$`,
+  },
+  {
     message: '"$0" stacks with margins. Use flex flex-col gap-*.',
     pattern: `${VARIANT}space-[xy]-\\S+$`,
   },
